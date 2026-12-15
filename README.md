@@ -8,7 +8,7 @@ I design and build interfaces for people managing work across queues, boards and
 
 <p><img src="portfolio/Taskora-1360.png" width="74%" alt="Atlas Ops board with issues grouped by stage"> <img src="portfolio/Taskora-390.png" width="22%" alt="Mobile view with focus on the moved issue and confirmation below"></p>
 
-I built drag controls for moving issues. The keyboard alternative restores focus after a move. For dense lists, I reduced cell padding from 16 to 8 px and kept the type at 14 px. The production entry bundle measured 97.13 KiB gzipped.
+I built drag controls for moving issues. The keyboard alternative restores focus after a move. For dense lists, I reduced cell padding from 16 to 8 px and kept the type at 14 px. The production entry bundle measured 97.14 KiB gzipped.
 
 [Open the board](https://akrambadr99.github.io/Taskora/board/) · [Source](https://github.com/Akrambadr99/Taskora)
 
@@ -30,6 +30,8 @@ Each dashboard card now opens its own record category. On narrow screens a label
 | [CareRoster](https://github.com/Akrambadr99/CareRoster) | [Search ward shifts](https://akrambadr99.github.io/CareRoster/). Zero matches and an empty clinical queue mean different things. | [Desktop](portfolio/CareRoster-1360.png) · [Mobile](portfolio/CareRoster-390.png) |
 | [CoralPoint](https://github.com/Akrambadr99/CoralPoint) | [Open LedgerSpring](https://akrambadr99.github.io/CoralPoint/). Change roles to see who can request, approve or release funding. | [Desktop](portfolio/CoralPoint-1360.png) · [Mobile](portfolio/CoralPoint-390.png) |
 | [FactoryOS](https://github.com/Akrambadr99/FactoryOS) | [Inspect order recovery](https://akrambadr99.github.io/FactoryOS/). Separate blocked orders from those ready to retry. | [Desktop](portfolio/FactoryOS-1360.png) · [Mobile](portfolio/FactoryOS-390.png) |
+
+I checked the board, work orders and both the overview and record screens in four dashboards at 390, 820 and 1360 px. After contrast and ARIA fixes, axe-core reported zero violations across those 30 samples. Screen reader testing remains open.
 
 ## How I evaluate AI-generated interfaces
 
