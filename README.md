@@ -1,33 +1,38 @@
 # Akram Badr
 
-**Frontend software engineer · React and TypeScript**
+**Frontend Engineer | React & TypeScript | UI/UX, Design Systems, Accessibility & AI-Generated Interface Evaluation.**
 
-I build tools for people who plan work and review changes. I care about what happens after a failed request, a filter change or a keyboard move. I also evaluate AI-generated interfaces by reproducing defects and comparing fixes.
+I design and build interfaces for people managing work across queues, boards and approvals. My work on two shipped client applications is confidential. These independent projects use sample data.
 
-## Independent demos
+## Taskora · Moving work across a board
 
-These new portfolio builds use sample data. MaintainOps runs locally with a separate API.
+<p><img src="portfolio/Taskora-1360.png" width="74%" alt="Atlas Ops board with issues grouped by stage"> <img src="portfolio/Taskora-390.png" width="22%" alt="Mobile view with focus on the moved issue and confirmation below"></p>
 
-[Taskora](https://akrambadr99.github.io/Taskora/) · [PortFlow](https://akrambadr99.github.io/PortFlow/) · [CareRoster](https://akrambadr99.github.io/CareRoster/) · [FactoryOS](https://akrambadr99.github.io/FactoryOS/) · [CoralPoint](https://akrambadr99.github.io/CoralPoint/)
+I paired drag controls with a keyboard alternative that restores focus after a move. For dense lists, I reduced cell padding from 16 to 8 px and kept the type at 14 px. The production entry bundle measured 97.13 KiB gzipped.
 
-## Start with these three
+[Open the board](https://akrambadr99.github.io/Taskora/board/) · [Source](https://github.com/Akrambadr99/Taskora)
 
-| Project | Interaction to inspect |
-|---|---|
-| [Taskora](https://github.com/Akrambadr99/Taskora) | Implemented pointer moves, a command palette and density controls. |
-| [MaintainOps](https://github.com/Akrambadr99/maintainops) | Built shared form controls and resource feedback. |
-| [PortFlow](https://github.com/Akrambadr99/PortFlow) | Implemented shared UI controls and distinguished the current page from the complete selection. |
+## MaintainOps · Scanning work orders
 
-## Related dashboard work
+<p><img src="portfolio/maintainops-1360.png" width="74%" alt="Work orders with search, status filters and separate priority labels"> <img src="portfolio/maintainops-390.png" width="22%" alt="Compact work order filters above the mobile table"></p>
 
-| Project | Interaction to inspect |
-|---|---|
-| [CareRoster](https://github.com/Akrambadr99/CareRoster) | Separated filtered matches from the complete shift queue and exposed approvals requiring another credential check. |
-| [LedgerSpring · CoralPoint](https://github.com/Akrambadr99/CoralPoint) | Linked the exception queue to journal, restriction and dispute sections. |
-| [FactoryOS](https://github.com/Akrambadr99/FactoryOS) | Separated blocked orders from actionable work. |
+I separated priority from status with explicit labels and color. Shared form controls preserve the work order title after a failed save, so a technician can retry without starting over.
 
-## How I review UI
+[Source and local setup](https://github.com/Akrambadr99/maintainops) · Requires a local API
 
-I compare the same task with the same inputs. I check visual hierarchy, keyboard order, narrow layouts and recovery after failure. A cleaner form still fails review if retrying silently changes the order.
+## Four decisions in operational dashboards
 
-[LinkedIn](https://www.linkedin.com/in/akram-badr-665036248/) · React · TypeScript · CSS · TanStack Query · Vitest · Playwright
+I made each dashboard card open its own record category. On narrow screens a labeled selector replaces the sidebar. The URL preserves the category through refresh and browser navigation.
+
+| Project and source | Interaction to try | Preview |
+| --- | --- | --- |
+| [PortFlow](https://github.com/Akrambadr99/PortFlow) | [Filter the berth queue](https://akrambadr99.github.io/PortFlow/). The total selection stays visible even when selected rows disappear. | [Desktop](portfolio/PortFlow-1360.png) · [Mobile](portfolio/PortFlow-390.png) |
+| [CareRoster](https://github.com/Akrambadr99/CareRoster) | [Search ward shifts](https://akrambadr99.github.io/CareRoster/). Zero matches and an empty clinical queue mean different things. | [Desktop](portfolio/CareRoster-1360.png) · [Mobile](portfolio/CareRoster-390.png) |
+| [CoralPoint](https://github.com/Akrambadr99/CoralPoint) | [Open LedgerSpring](https://akrambadr99.github.io/CoralPoint/). Change roles to see who can request, approve or release funding. | [Desktop](portfolio/CoralPoint-1360.png) · [Mobile](portfolio/CoralPoint-390.png) |
+| [FactoryOS](https://github.com/Akrambadr99/FactoryOS) | [Inspect order recovery](https://akrambadr99.github.io/FactoryOS/). Separate blocked orders from those ready to retry. | [Desktop](portfolio/FactoryOS-1360.png) · [Mobile](portfolio/FactoryOS-390.png) |
+
+## How I evaluate AI-generated interfaces
+
+[Compare two mobile booking forms](portfolio/review.md). Both lost the connection. Only one kept the order at two seats for $48.
+
+[LinkedIn](https://www.linkedin.com/in/akram-badr-665036248/)
