@@ -2,13 +2,13 @@
 
 **Frontend Engineer | React & TypeScript | UI/UX, Design Systems, Accessibility & AI-Generated Interface Evaluation.**
 
-I design and build interfaces for people managing work across queues, boards and approvals. My work on two shipped client applications is confidential. These independent projects use sample data.
+I design and build interfaces for people managing work across queues, boards and approvals. My work on two shipped client applications is confidential. These independent projects use sample data. I used AI assistance for the latest portfolio refinements and browser checks.
 
 ## Taskora · Moving work across a board
 
 <p><img src="portfolio/Taskora-1360.png" width="74%" alt="Atlas Ops board with issues grouped by stage"> <img src="portfolio/Taskora-390.png" width="22%" alt="Mobile view with focus on the moved issue and confirmation below"></p>
 
-I paired drag controls with a keyboard alternative that restores focus after a move. For dense lists, I reduced cell padding from 16 to 8 px and kept the type at 14 px. The production entry bundle measured 97.13 KiB gzipped.
+I built drag controls for moving issues. The keyboard alternative restores focus after a move. For dense lists, I reduced cell padding from 16 to 8 px and kept the type at 14 px. The production entry bundle measured 97.13 KiB gzipped.
 
 [Open the board](https://akrambadr99.github.io/Taskora/board/) · [Source](https://github.com/Akrambadr99/Taskora)
 
@@ -16,13 +16,13 @@ I paired drag controls with a keyboard alternative that restores focus after a m
 
 <p><img src="portfolio/maintainops-1360.png" width="74%" alt="Work orders with search, status filters and separate priority labels"> <img src="portfolio/maintainops-390.png" width="22%" alt="Compact work order filters above the mobile table"></p>
 
-I separated priority from status with explicit labels and color. Shared form controls preserve the work order title after a failed save, so a technician can retry without starting over.
+I separated priority from status with explicit labels and color. Shared form controls preserve the work order title during a failed lookup, so a technician can retry without starting over.
 
 [Source and local setup](https://github.com/Akrambadr99/maintainops) · Requires a local API
 
 ## Four decisions in operational dashboards
 
-I made each dashboard card open its own record category. On narrow screens a labeled selector replaces the sidebar. The URL preserves the category through refresh and browser navigation.
+Each dashboard card now opens its own record category. On narrow screens a labeled selector replaces the sidebar. The URL preserves the category through refresh and browser navigation.
 
 | Project and source | Interaction to try | Preview |
 | --- | --- | --- |
